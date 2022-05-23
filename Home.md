@@ -3,4 +3,6 @@
 ![Prionchulus sp.](https://flic.kr/p/2ngz2qk)
 
 
-[[https://github.com/lperepol/NematodesOfAnOldGrowthForest/blob/master/img/1288.jpg|alt=Nematode]]
+
+
+[[https://github.com/lperepol/NematodesOfAnOldGrowthForest/blob/master/img/1288.jpg|alt=Nematode]| width=100]
