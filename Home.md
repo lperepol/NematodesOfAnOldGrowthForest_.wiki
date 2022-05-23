@@ -1,6 +1,10 @@
-![Prionchulus sp.](https://flic.kr/p/2ngtt8o)Welcome to the NematodesOfAnOldGrowthForest wiki!
+Welcome to the NematodesOfAnOldGrowthForest wiki!
 
-![Prionchulus sp.](https://flic.kr/p/2ngz2qk)
+
+![Prionchulus sp.](https://flic.kr/p/2ngtt8o)
+
+
+![Prionchulus sp.](https://flic.kr/p/2ngz2qk | width=100)
 
 
 
