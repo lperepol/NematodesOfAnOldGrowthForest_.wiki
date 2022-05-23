@@ -4,7 +4,8 @@ Welcome to the NematodesOfAnOldGrowthForest wiki!
 ![Prionchulus sp.](https://flic.kr/p/2ngtt8o)
 
 
-![Prionchulus sp.](https://flic.kr/p/2ngz2qk | width=100px)
+![Prionchulus sp.](https://nematode.unl.edu/xibrasil6.jpg | width=100px)
+
 
 
 
