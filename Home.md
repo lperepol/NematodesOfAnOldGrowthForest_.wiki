@@ -5,4 +5,4 @@
 
 
 
-[[https://github.com/lperepol/NematodesOfAnOldGrowthForest/blob/master/img/1288.jpg|alt=Nematode]| width=100]
+[[https://github.com/lperepol/NematodesOfAnOldGrowthForest/blob/master/img/1288.jpg|alt=Nematode | width=100]]
