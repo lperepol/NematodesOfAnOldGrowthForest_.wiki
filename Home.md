@@ -1,4 +1,4 @@
-# Welcome to the NematodesOfAnOldGrowthForest wiki!
+# Welcome to the Nematodes Of An Old Growth Forest wiki!
 
 Metadata found in the files contains nematode morphometric parameters and additional columns about raw image data.
 These are the columns found in the Created_AllImageMetadata.csv file:
