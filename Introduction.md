@@ -1,6 +1,6 @@
 # Welcome to the Nematodes Of An Old Growth Forest wiki!
 
-Metadata found in the files contains nematode morphometric parameters and additional columns about raw image data.
+Metadata found in the "Metadata directory" contain files about the raw image data. Each file has nematode morphometric parameters and additional columns that describe image data. These files are used by the Python programming language to annotate and group images by taxonomy. 
 These are the columns found in the Created_AllImageMetadata.csv file:
 
 
